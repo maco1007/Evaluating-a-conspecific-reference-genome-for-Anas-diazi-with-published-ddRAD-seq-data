@@ -100,6 +100,4 @@ bcftools 1.21 (htslib 1.21) · BWA 0.7.17-r1188 · samtools 1.13 · minimap2 2.3
 
 ## Citation and licence
 
-If you use these data or code, please cite the manuscript above and, for the underlying reads, Brown et al. (2022b). Code: [licence, e.g. MIT]. Derived tables: [licence, e.g. CC BY 4.0]. Archived release: [Zenodo DOI].
-
-Contact: [name, e-mail].
+If you use these data or code, please cite the manuscript above and, for the underlying reads, Brown et al. (2022b). 
