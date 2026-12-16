@@ -2,7 +2,7 @@
 
 Code and derived results supporting:
 
-> [Authors]. **[English title of the manuscript]**. [Journal], [year]. DOI: [DOI]
+Padilla-Aguilar Patricia, Bravo-Vinaja María Guadalupe, Colón Quezada David, Solano De la Cruz Marco Tulio
 
 This repository contains the scripts and summary tables used to test whether the *Anas diazi* (Mexican duck) genome assembly (`purged`; Padilla-Aguilar et al., *BMC Genomics* 27:879, 2026) performs as a reference genome in a real population-genomic analysis. The analysis re-processes the 387 ddRAD-seq samples of Brown et al. (2022b, *Sci Rep*) against two references with identical methods:
 
