@@ -17,7 +17,7 @@ Raw reads are **not** redistributed here. They are public in ENA (study accessio
 ## Repository layout
 
 ```
-scripts/      all analysis code, numbered in execution order (see "Pipeline")
+scripts/      see "Pipeline"
 results/      derived tables, one folder per pipeline step (names match the scripts' output folders)
 metadata/     sample table and ENA run tables
 figures/      final figures and map [PNG + PDF]
